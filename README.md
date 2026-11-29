@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived. This project has moved to [agentsec-core](https://github.com/agentic-suite/agentsec-core)** (import tag `import/agentdrill`). This repository is archived and no longer maintained.
+
 # agentdrill
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
